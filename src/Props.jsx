@@ -1,7 +1,6 @@
 import React from 'react'
 
-function Props({a, b, c, d}) {
-    const boolean =1;
+function Props({a, b, c, d, e}) {
   return (
     <>
     <p>Props Learning</p>
@@ -18,7 +17,7 @@ function Props({a, b, c, d}) {
     
     <p>---</p>
     <h2>Conditional</h2>
-    <p>{boolean? a + b : a - b }</p>
+    <p>{e? a + b : a - b}</p>
     </>
   )
 }
