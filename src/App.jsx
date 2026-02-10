@@ -1,19 +1,21 @@
-import { useState } from 'react'
-import Header from './Header.jsx'
-import Footer from './Footer.jsx'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { useState } from "react";
+import reactLogo from "./assets/react.svg";
+import viteLogo from "/vite.svg";
+import "./App.css";
+import Greeting from "./Greeting.jsx";
+import ToggleButton from "./ToggleButton.jsx";
+import Counter from "./Counter.jsx";
+import InputMirror from "./InputMirror.jsx";
 
 function App() {
-
   return (
     <>
-      <Header />
-      <div>Body</div>
-      <Footer />
+      <Greeting />
+      <ToggleButton />
+      <Counter />
+      <InputMirror />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
